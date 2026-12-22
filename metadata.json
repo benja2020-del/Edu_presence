@@ -1,0 +1,6 @@
+{
+  "name": "edu_presence",
+  "description": "Application de gestion et d'appel des présences avec architecture MVVM, persistance SQLite locale, tableau de bord statistique, tests du taux de présence et export complet du projet Flutter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
