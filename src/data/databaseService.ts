@@ -32,7 +32,7 @@ class DatabaseService {
 
     this.initPromise = (async () => {
       const SQL = await initSqlJs({
-        locateFile: (file: string) => `/${file}`,
+        locateFile: () => '/sql-wasm.wasm',
       });
 
       let loaded = false;
